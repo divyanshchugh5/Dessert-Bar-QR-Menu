@@ -1,0 +1,243 @@
+{
+  "title": "Basant Dessert Bar",
+  "subtitle": "Premium Desserts · Waffles · Shakes · Sundaes",
+  "categories": [
+    {
+      "name":"FAVOURITE ICE CREAM",
+      "items":[
+        {"name":"Vanilla Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹80"},{"label":"Cup Double Scoop","price":"₹140"}]},
+        {"name":"Strawberry Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹80"},{"label":"Cup Double Scoop","price":"₹140"}]},
+        {"name":"Malai Kulfi Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Kaju Kishmish Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Raj Bhogh Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Mango Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹80"},{"label":"Cup Double Scoop","price":"₹140"}]},
+        {"name":"Kesar Pista Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Tutti Frutti Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Black Currant Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"American Nuts Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Butter Scotch Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Paan Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Chocolate Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Kashmiri Gulkand Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Kesar Pista Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Cappuccino Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]},
+        {"name":"Chocolate Choco Chips Ice Cream","variations":[{"label":"Cup Single Scoop","price":"₹90"},{"label":"Cup Double Scoop","price":"₹150"}]}
+      ]
+    },
+    {
+      "name": "BELGIAN WAFFLE",
+      "items": [
+        {"name":"Nutella Blast Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Fruit Overload Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Kitkat Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Banana Nutella Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Oreo Cookie Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Chocolato Berry Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Brownie Belgian Waffle","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]}
+      ]
+    },
+    {
+      "name": "BUBBLE WAFFLE",
+      "items": [
+        {"name":"Oreo Cookies & Cream Bubble Waffle","price":"₹300"},
+        {"name":"Chocolate Nutella Love Bubble Waffle","price":"₹300"},
+        {"name":"Fresh Fruit Swing Bubble Waffle","price":"₹300"},
+        {"name":"Chocolate Overdose Bubble Waffle","price":"₹350"},
+        {"name":"Brownie Bubble Waffle","price":"₹300"},
+        {"name":"Great Banana And Caramel Bubble Waffle","price":"₹350"},
+        {"name":"Kitkat Bubble Waffle","price":"₹300"},
+        {"name":"Fresh Strawberries Bubble Waffle","price":"₹350"},
+        {"name":"Red Velvet Bubble Waffle","price":"₹350"}
+      ]
+    },
+    {
+      "name":"CREPES",
+      "items":[
+        {"name":"Banana Caramel Crepes","price":"₹260"},
+        {"name":"Chocolate Brownie Crepes","price":"₹260"},
+        {"name":"Berry Nutella Crepes","price":"₹260"},
+        {"name":"Nuts Over Nutella Crepes","price":"₹260"},
+        {"name":"Masters Special Crepes","price":"₹300"}
+      ]
+    },
+    {
+      "name":"DIVINE ICE CREAM",
+      "items":[
+        {"name":"Kashmiri Gulkand Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Strawberry Cheese Cake Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Black Cookie Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Chocolate Choco Chip Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Rum Raisin Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Ananas Ice Cream","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]}
+      ]
+    },
+    {
+      "name":"FRUIT SHAKES",
+      "items":[
+        {"name":"Mango","price":"₹180"},
+        {"name":"Chikoo","price":"₹180"},
+        {"name":"Banana Kitkat","price":"₹180"},
+        {"name":"Dragon","price":"₹180"},
+        {"name":"Mix Fruit","price":"₹180"},
+        {"name":"Strawberry","price":"₹180"},
+        {"name":"Avocado Shake","price":"₹180"},
+        {"name":"Khajoor (Dates) Shake","price":"₹180"},
+        {"name":"Dry Fruits Shake","price":"₹180"}
+      ]
+    },
+    {
+      "name":"GOURMET",
+      "description":"Available in Medium ₹130 and Large ₹200",
+      "items":[
+        {"name":"Strawberry Cheese Cake"},
+        {"name":"Belgian Chocolate"},
+        {"name":"Bubble Gum"},
+        {"name":"Ferrero Rocher"},
+        {"name":"Cookies & Cream"},
+        {"name":"Tiramisu Popcorn"},
+        {"name":"Bourbon Whiskey"},
+        {"name":"Ras Malai"},
+        {"name":"Cotton Candy Gourmet"},
+        {"name":"Blueberry"},
+        {"name":"Basant Special Gourmet"},
+        {"name":"Choco Chip"},
+        {"name":"Litchi Gourmet"},
+        {"name":"Fruit Cocktail"}
+      ]
+    },
+    {
+      "name":"ICE CREAM ROLL",
+      "items":[
+        {"name":"Ferrero Rocher Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Belgian Dark Chocolate Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Nutella Ice Cream Roll","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Fresh Fruit Ice Cream Roll","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Black Currant Ice Cream Roll","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Strawberry Ice Cream Roll (Seasonal)","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Mango Ice Cream Roll (Seasonal)","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Oreo Cookie Ice Cream Roll","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Kitkat Ice Cream Roll","variations":[{"label":"Half","price":"₹200"},{"label":"Full","price":"₹350"}]},
+        {"name":"Lindt Dark Chocolate Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Biscoff Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"Peanut Butter Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]},
+        {"name":"All Chocolate Ice Cream Roll","variations":[{"label":"Half","price":"₹250"},{"label":"Full","price":"₹400"}]}
+      ]
+    },
+    {
+      "name":"ICE CREAM SHAKES",
+      "items":[
+        {"name":"Chocolate Shake","price":"₹180"},
+        {"name":"Strawberry Shake","price":"₹180"},
+        {"name":"Belgian Dark Chocolate Shake","price":"₹180"},
+        {"name":"Mango Magic Shake","price":"₹150"},
+        {"name":"Cold Coffee","price":"₹79"},
+        {"name":"Cold Coffee (Ice Cream)","price":"₹129"}
+      ]
+    },
+    {
+      "name":"ICE CREAM TACOS",
+      "items":[
+        {"name":"Nutella Banana Taco","price":"₹250"},
+        {"name":"Red Velvet Taco","price":"₹250"},
+        {"name":"Fresh Mango Taco","price":"₹250"},
+        {"name":"Chewy Chocolate Brownie Fudge Taco","price":"₹260"},
+        {"name":"Blueberry Cheese Cake Taco","price":"₹260"},
+        {"name":"Masters Special Taco","price":"₹300"}
+      ]
+    },
+    {
+      "name":"KULFI",
+      "items":[
+        {"name":"Sugar Free Kulfi","price":"₹50"},
+        {"name":"Basant Special Dry Fruit Kulfi","price":"₹70"},
+        {"name":"Flavoured Kulfi","price":"₹70"},
+        {"name":"Masters Special Milk Badam Kulfi","price":"₹100"},
+        {"name":"Basant Special Kesar Pista Kulfi","price":"₹100"},
+        {"name":"Basant Special Plain Kulfi","price":"₹50"},
+        {"name":"Matka Kulfi","price":"₹100"}
+      ]
+    },
+    {
+      "name":"MINI PAN CAKES",
+      "items":[
+        {"name":"Nutella Mess Mini Pan Cake","price":"₹250"},
+        {"name":"Brownie Crush Mini Pan Cake","price":"₹250"},
+        {"name":"White Chocolate Mini Pan Cake","price":"₹250"},
+        {"name":"Red Velvet Mini Pan Cake","price":"₹300"},
+        {"name":"Fruit Mania Mini Pan Cakes","price":"₹250"}
+      ]
+    },
+    {
+      "name":"PREMIUM TUB",
+      "items":[
+        {"name":"Vanilla Premium Tub","price":"₹230"},
+        {"name":"Strawberry Premium Tub","price":"₹230"},
+        {"name":"Butter Scotch Premium Tub","price":"₹295"},
+        {"name":"American Nuts Premium Tub","price":"₹340"},
+        {"name":"Black Currant Premium Tub","price":"₹255"},
+        {"name":"Mango Premium Tub","price":"₹250"},
+        {"name":"Fruit Cocktail Premium Tub","price":"₹285"},
+        {"name":"Kesar Pista Premium Tub","price":"₹285"},
+        {"name":"Roasted Almond Premium Tub","price":"₹285"},
+        {"name":"Cookies & Cream Tub","price":"₹395"},
+        {"name":"Raj Bhog Premium Tub","price":"₹315"},
+        {"name":"Tutti Fruiti Premium Tub","price":"₹260"},
+        {"name":"Rajwadi Kulfi Tub","price":"₹375"},
+        {"name":"Kashmiri Gulkand Tub","price":"₹315"},
+        {"name":"Malai Kulfi Tub","price":"₹305"},
+        {"name":"Real Chocolate Tub","price":"₹290"}
+      ]
+    },
+    {
+      "name":"BASANT SPECIAL FRUIT ICE CREAM TUB",
+      "items":[
+        {"name":"250 gm","price":"₹165"},
+        {"name":"500 gm","price":"₹320"},
+        {"name":"1 kg","price":"₹630"},
+        {"name":"Kaju Badam Sugarless Brick","price":"₹260"},
+        {"name":"Pista Sugarless Tub","price":"₹260"},
+        {"name":"Vanilla Sugarless Brick","price":"₹250"},
+        {"name":"Blueberry Tub","price":"₹255"}
+      ]
+    },
+    {
+      "name":"SMOOTHIES",
+      "items":[
+        {"name":"Mango Smoothie","price":"₹150"},
+        {"name":"Strawberry Smoothie","price":"₹150"},
+        {"name":"Litchi Smoothie","price":"₹150"},
+        {"name":"Chickoo (Seasonal) Smoothie","price":"₹150"},
+        {"name":"Mix Fruit Smoothie","price":"₹150"},
+        {"name":"Master's Special Smoothie","price":"₹200"}
+      ]
+    },
+    {
+      "name":"STICK POP WAFFLE",
+      "items":[
+        {"name":"Chocolate Crush Pop Waffle","price":"₹260"},
+        {"name":"Nutella Stick Pop Waffle","price":"₹260"}
+      ]
+    },
+    {
+      "name":"SUGAR FREE ICE CREAM",
+      "items":[
+        {"name":"Vanilla Sugarfree","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Kaju Badam Sugarfree","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]},
+        {"name":"Pista Sugarfree","variations":[{"label":"Medium","price":"₹90"},{"label":"Large","price":"₹150"}]}
+      ]
+    },
+    {
+      "name":"SUNDAES",
+      "items":[
+        {"name":"Banana Split","price":"₹300"},
+        {"name":"Brownie A'la Mode","price":"₹300"},
+        {"name":"Oreo Cookie Sundae","price":"₹300"},
+        {"name":"Chocolate Madness Sundae","price":"₹300"},
+        {"name":"Tutti Fruity Glass","price":"₹260"},
+        {"name":"Traffic Jam Sundae","price":"₹260"},
+        {"name":"Fresh Fruit Basket","price":"₹300"},
+        {"name":"Thunder Hot Fudge","price":"₹300"}
+      ]
+    }
+  ]
+}

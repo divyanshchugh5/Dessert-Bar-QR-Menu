@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dessert Bar By Bassant Menu</title>
+    <style>
+      :root {
+        --bg: #f9f2e9;
+        --panel: #fffaf5;
+        --panel-soft: #fff2e7;
+        --text: #3b1f14;
+        --muted: #7f5e49;
+        --accent: #7d285b;
+        --accent2: #c67320;
+        --border: rgba(130, 88, 54, 0.18);
+      }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body {
+        margin:0;
+        min-height:100vh;
+        background:
+          radial-gradient(circle at top left, rgba(255,255,255,.95), transparent 32%),
+          radial-gradient(circle at calc(100% - 180px) 100px, rgba(255,224,210,.85), transparent 24%),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 220'%3E%3Cpath d='M50 80 C50 45 95 20 95 55 C95 20 140 45 140 80 C140 108 114 140 95 140 C76 140 50 108 50 80 Z' fill='%23f7c3ce' stroke='%23c67320' stroke-width='8'/%3E%3Cpath d='M75 140 L100 215 L50 215 Z' fill='%23e0a35a' stroke='%23a95c28' stroke-width='8'/%3E%3Cpath d='M50 80 C60 55 80 50 95 55 C110 60 130 55 140 80' fill='none' stroke='%23ffffff' stroke-width='10'/%3E%3C/svg%3E") top 22px left 22px no-repeat,
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 220'%3E%3Cpath d='M50 80 C50 45 95 20 95 55 C95 20 140 45 140 80 C140 108 114 140 95 140 C76 140 50 108 50 80 Z' fill='%23fff1d9' stroke='%23c67320' stroke-width='8'/%3E%3Cpath d='M75 140 L100 215 L50 215 Z' fill='%23d6a664' stroke='%23a95c28' stroke-width='8'/%3E%3Cpath d='M50 80 C60 55 80 50 95 55 C110 60 130 55 140 80' fill='none' stroke='%23ffffff' stroke-width='10'/%3E%3C/svg%3E") bottom 16px right 30px no-repeat,
+          linear-gradient(180deg, #fdf6f1, #f5e4d6 100%);
+        color: var(--text);
+        font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      body::before,
+      body::after {
+        content: '';
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        width: 90px;
+        pointer-events: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3Cpath d='M32 6 C20 6 8 18 8 32 C8 48 20 62 32 62 C44 62 56 48 56 32 C56 18 44 6 32 6 Z' fill='%23ffd6da' stroke='%23c67320' stroke-width='3'/%3E%3Cpath d='M32 54 L32 78' stroke='%23a95c28' stroke-width='6'/%3E%3Cpath d='M20 30 C24 20 28 18 32 26 C36 34 40 32 44 24' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E");
+        background-repeat: repeat-y;
+        background-position: center 24px;
+        opacity: 0.18;
+      }
+      body::before {
+        left: 0;
+        transform: rotate(-6deg);
+        background-size: 70px;
+      }
+      body::after {
+        right: 0;
+        transform: rotate(6deg);
+        background-size: 70px;
+      }
+      .page {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 24px 18px 48px;
+      }
+      .header {
+        display:grid;
+        gap:24px;
+        padding:32px;
+        background: radial-gradient(circle at top right, #fff3e3, transparent 35%), #fff7f0;
+        border:1px solid var(--border);
+        border-radius:32px;
+        box-shadow:0 30px 70px rgba(133,83,49,.08);
+      }
+      .brand {
+        display:grid;
+        gap:18px;
+      }
+      .brand h1 {
+        margin:0;
+        font-size:clamp(2.8rem,3.5vw,4.4rem);
+        letter-spacing:.18em;
+        text-transform:uppercase;
+      }
+      .brand p {
+        margin:0;
+        max-width:760px;
+        color:var(--muted);
+        font-size:1rem;
+        line-height:1.8;
+      }
+      .hero-cards {
+        display:grid;
+        grid-template-columns:repeat(3, minmax(0, 1fr));
+        gap:18px;
+      }
+      .hero-card {
+        position:relative;
+        min-height:180px;
+        border-radius:28px;
+        padding:22px;
+        background: linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,234,210,.95));
+        border:1px solid rgba(215, 160, 120, .18);
+        box-shadow:0 18px 40px rgba(121,85,61,.08);
+        overflow:hidden;
+      }
+      .hero-card::before {
+        content:'';
+        position:absolute;
+        top:-12%;
+        right:-20%;
+        width:160px;
+        height:160px;
+        border-radius:50%;
+        background: rgba(255, 182, 111, .12);
+      }
+      .hero-card .icon {
+        font-size:2.8rem;
+        margin-bottom:16px;
+        display:inline-flex;
+      }
+      .hero-card h3 {
+        margin:0 0 10px;
+        font-size:1.1rem;
+        color:var(--accent);
+      }
+      .hero-card p {
+        margin:0;
+        color:var(--muted);
+        line-height:1.7;
+      }
+      .top-nav {
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+      }
+      .nav-button {
+        border:none;
+        border-radius:999px;
+        padding:12px 18px;
+        background:rgba(123,40,92,.08);
+        color:var(--accent);
+        font-weight:700;
+        cursor:pointer;
+        transition:.25s ease;
+      }
+      .nav-button.active,
+      .nav-button:hover {
+        background: linear-gradient(135deg, #7d285b, #c67320);
+        color:#fff;
+      }
+      .category-list {
+        display:grid;
+        gap:24px;
+        margin-top:26px;
+      }
+      .category {
+        padding:24px;
+        border-radius:28px;
+        background:var(--panel);
+        border:1px solid var(--border);
+        box-shadow:0 20px 45px rgba(121,85,61,.05);
+      }
+      .section-title {
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:16px;
+        margin:0 0 18px;
+      }
+      .section-title h2 {
+        margin:0;
+        font-size:1.35rem;
+        color:var(--accent);
+        letter-spacing:.05em;
+        text-transform:uppercase;
+      }
+      .section-title span {
+        color:var(--muted);
+        font-size:.95rem;
+      }
+      .item-group {
+        display:grid;
+        gap:18px;
+      }
+      .item-card {
+        display:grid;
+        gap:12px;
+        padding:20px 22px;
+        border-radius:22px;
+        background:linear-gradient(135deg, #fffdf8, #fff4e7);
+        border:1px solid rgba(215, 160, 120, .14);
+      }
+      .item-card-inner {
+        display:flex;
+        align-items:center;
+        gap:14px;
+      }
+      .item-icon {
+        width:48px;
+        height:48px;
+        display:grid;
+        place-items:center;
+        border-radius:18px;
+        background: rgba(125,40,91,.08);
+        color: var(--accent);
+        font-size:1.45rem;
+        box-shadow: inset 0 0 0 1px rgba(125,40,91,.1);
+      }
+      .item-card strong {
+        display:flex;
+        justify-content:space-between;
+        gap:16px;
+        font-size:1rem;
+        color:var(--text);
+        width:100%;
+      }
+      .item-card strong .price {
+        color:var(--accent2);
+      }
+      .item-variations {
+        display:grid;
+        gap:10px;
+        list-style:none;
+        margin:0;
+        padding:0 0 0 12px;
+        color:var(--muted);
+        font-size:.96rem;
+      }
+      .item-variations li {
+        display:flex;
+        justify-content:space-between;
+        gap:18px;
+      }
+      .item-variations li::before {
+        content:'•';
+        margin-right:8px;
+        color:var(--accent2);
+      }
+      .signature {
+        margin-top:32px;
+        padding:22px 24px;
+        border-radius:24px;
+        background:linear-gradient(135deg, #fff2e3, #fff7f1);
+        border:1px solid rgba(215, 160, 120, .16);
+        color:var(--muted);
+        font-size:.98rem;
+        line-height:1.8;
+      }
+      @media (max-width:960px) {
+        .hero-cards { grid-template-columns:1fr; }
+      }
+      @media (max-width:780px) {
+        .header { padding:24px; }
+        .nav-button { flex:1 1 45%; }
+      }
+      @media (max-width:600px) {
+        .item-card strong { flex-direction:column; align-items:flex-start; gap:8px; }
+        .item-card { padding:18px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="brand">
+          <h1>Dessert Bar By Bassant</h1>
+          <p>Discover our premium dessert collection: waffles, ice creams, shakes, tacos and sundae favorites. Everything is arranged by category so you can jump straight to what you want.</p>
+        </div>
+        <div class="hero-cards">
+          <article class="hero-card">
+            <div class="icon">🍨</div>
+            <h3>Signature Ice Creams</h3>
+            <p>Rich, creamy favorites crafted with premium ingredients and bold flavors.</p>
+          </article>
+          <article class="hero-card">
+            <div class="icon">🧇</div>
+            <h3>Gourmet Waffles</h3>
+            <p>Belgian and bubble waffles topped with fresh fruits, sauces, and crunchy treats.</p>
+          </article>
+          <article class="hero-card">
+            <div class="icon">🥤</div>
+            <h3>Chilled Shakes</h3>
+            <p>Refreshing shakes and smoothies made to order for the perfect dessert drink.</p>
+          </article>
+        </div>
+        <div class="top-nav" id="categoryNav"></div>
+      </header>
+
+      <main class="category-list" id="menu"></main>
+    </div>
+
+    <script>
+      async function createMenu() {
+        const response = await fetch('menu.json');
+        const data = await response.json();
+        const menu = document.getElementById('menu');
+        const nav = document.getElementById('categoryNav');
+
+        data.categories.forEach((category, index) => {
+          const button = document.createElement('button');
+          button.className = 'nav-button';
+          button.textContent = category.name;
+          button.addEventListener('click', () => {
+            document.querySelectorAll('.nav-button').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            document.querySelectorAll('.category').forEach(section => {
+              section.style.display = section.dataset.category === category.name ? 'grid' : 'none';
+            });
+          });
+          nav.appendChild(button);
+
+          const section = document.createElement('section');
+          section.className = 'category';
+          section.dataset.category = category.name;
+          const titleRow = document.createElement('div');
+          titleRow.className = 'section-title';
+          const title = document.createElement('h2');
+          title.textContent = category.name;
+          titleRow.appendChild(title);
+          if (category.description) {
+            const sub = document.createElement('span');
+            sub.textContent = category.description;
+            titleRow.appendChild(sub);
+          }
+          section.appendChild(titleRow);
+
+          const items = document.createElement('div');
+          items.className = 'item-group';
+          category.items.forEach(item => {
+            const itemCard = document.createElement('article');
+            itemCard.className = 'item-card';
+
+            const row = document.createElement('div');
+            row.className = 'item-card-inner';
+            const icon = document.createElement('div');
+            icon.className = 'item-icon';
+            const categoryIcons = {
+              'FAVOURITE ICE CREAM': '🍨',
+              'BELGIAN WAFFLE': '🧇',
+              'MILKSHAKES': '🥤',
+              'BERRY CRUSH': '🍓',
+              'CHOCOLATE SUNDAE': '🍫',
+              'COFFEE LOVERS': '☕',
+              'FUDGE PIE': '🥧',
+              'CANDY TOFFEE': '🍬',
+              'HOT ICE CREAM': '🔥',
+              'SUNDAES': '🍦',
+              'WAFFLE': '🧇',
+              'SHAKE': '🥤',
+            };
+            icon.textContent = categoryIcons[category.name] || '✨';
+            row.appendChild(icon);
+
+            const line = document.createElement('strong');
+            line.innerHTML = `<span>${item.name}</span>` + (item.price ? `<span class="price">${item.price}</span>` : '');
+            row.appendChild(line);
+            itemCard.appendChild(row);
+
+            if (item.variations) {
+              const list = document.createElement('ul');
+              list.className = 'item-variations';
+              item.variations.forEach(v => {
+                const rowVar = document.createElement('li');
+                rowVar.innerHTML = `<span>${v.label}</span><strong>${v.price}</strong>`;
+                list.appendChild(rowVar);
+              });
+              itemCard.appendChild(list);
+            }
+            items.appendChild(itemCard);
+          });
+          section.appendChild(items);
+          menu.appendChild(section);
+
+          if (index === 0) {
+            button.classList.add('active');
+          }
+        });
+
+        document.querySelectorAll('.category').forEach((section, index) => {
+          if (index !== 0) section.style.display = 'none';
+        });
+      }
+
+      createMenu().catch(console.error);
+    </script>
+  </body>
+</html>

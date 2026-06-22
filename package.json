@@ -1,0 +1,11 @@
+{
+  "name": "qr-menu-dessert-bar",
+  "version": "1.0.0",
+  "description": "Static menu and QR code generator for Dessert Bar by Bassant",
+  "scripts": {
+    "generate:qrcodes": "node qr-generator.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.1"
+  }
+}
