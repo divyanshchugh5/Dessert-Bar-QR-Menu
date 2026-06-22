@@ -23,34 +23,9 @@
         background:
           radial-gradient(circle at top left, rgba(255,255,255,.95), transparent 32%),
           radial-gradient(circle at calc(100% - 180px) 100px, rgba(255,224,210,.85), transparent 24%),
-          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 220'%3E%3Cpath d='M50 80 C50 45 95 20 95 55 C95 20 140 45 140 80 C140 108 114 140 95 140 C76 140 50 108 50 80 Z' fill='%23f7c3ce' stroke='%23c67320' stroke-width='8'/%3E%3Cpath d='M75 140 L100 215 L50 215 Z' fill='%23e0a35a' stroke='%23a95c28' stroke-width='8'/%3E%3Cpath d='M50 80 C60 55 80 50 95 55 C110 60 130 55 140 80' fill='none' stroke='%23ffffff' stroke-width='10'/%3E%3C/svg%3E") top 22px left 22px no-repeat,
-          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 220'%3E%3Cpath d='M50 80 C50 45 95 20 95 55 C95 20 140 45 140 80 C140 108 114 140 95 140 C76 140 50 108 50 80 Z' fill='%23fff1d9' stroke='%23c67320' stroke-width='8'/%3E%3Cpath d='M75 140 L100 215 L50 215 Z' fill='%23d6a664' stroke='%23a95c28' stroke-width='8'/%3E%3Cpath d='M50 80 C60 55 80 50 95 55 C110 60 130 55 140 80' fill='none' stroke='%23ffffff' stroke-width='10'/%3E%3C/svg%3E") bottom 16px right 30px no-repeat,
           linear-gradient(180deg, #fdf6f1, #f5e4d6 100%);
         color: var(--text);
         font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      }
-      body::before,
-      body::after {
-        content: '';
-        position: fixed;
-        top: 0;
-        bottom: 0;
-        width: 90px;
-        pointer-events: none;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 80'%3E%3Cpath d='M32 6 C20 6 8 18 8 32 C8 48 20 62 32 62 C44 62 56 48 56 32 C56 18 44 6 32 6 Z' fill='%23ffd6da' stroke='%23c67320' stroke-width='3'/%3E%3Cpath d='M32 54 L32 78' stroke='%23a95c28' stroke-width='6'/%3E%3Cpath d='M20 30 C24 20 28 18 32 26 C36 34 40 32 44 24' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E");
-        background-repeat: repeat-y;
-        background-position: center 24px;
-        opacity: 0.18;
-      }
-      body::before {
-        left: 0;
-        transform: rotate(-6deg);
-        background-size: 70px;
-      }
-      body::after {
-        right: 0;
-        transform: rotate(6deg);
-        background-size: 70px;
       }
       .page {
         max-width: 1180px;
