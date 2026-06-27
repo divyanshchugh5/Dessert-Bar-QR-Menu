@@ -170,22 +170,22 @@
     {
       "name":"PREMIUM TUB",
       "items":[
-        {"name":"Vanilla Premium Tub","price":"₹230"},
-        {"name":"Strawberry Premium Tub","price":"₹230"},
-        {"name":"Butter Scotch Premium Tub","price":"₹295"},
-        {"name":"American Nuts Premium Tub","price":"₹340"},
-        {"name":"Black Currant Premium Tub","price":"₹255"},
-        {"name":"Mango Premium Tub","price":"₹250"},
-        {"name":"Fruit Cocktail Premium Tub","price":"₹285"},
-        {"name":"Kesar Pista Premium Tub","price":"₹285"},
-        {"name":"Roasted Almond Premium Tub","price":"₹285"},
-        {"name":"Cookies & Cream Tub","price":"₹395"},
-        {"name":"Raj Bhog Premium Tub","price":"₹315"},
-        {"name":"Tutti Fruiti Premium Tub","price":"₹260"},
-        {"name":"Rajwadi Kulfi Tub","price":"₹375"},
-        {"name":"Kashmiri Gulkand Tub","price":"₹315"},
-        {"name":"Malai Kulfi Tub","price":"₹305"},
-        {"name":"Real Chocolate Tub","price":"₹290"}
+        {"name":"Vanilla Premium Tub","price":"MRP"},
+        {"name":"Strawberry Premium Tub","price":"MRP"},
+        {"name":"Butter Scotch Premium Tub","price":"MRP"},
+        {"name":"American Nuts Premium Tub","price":"MRP"},
+        {"name":"Black Currant Premium Tub","price":"MRP"},
+        {"name":"Mango Premium Tub","price":"MRP"},
+        {"name":"Fruit Cocktail Premium Tub","price":"MRP"},
+        {"name":"Kesar Pista Premium Tub","price":"MRP"},
+        {"name":"Roasted Almond Premium Tub","price":"MRP"},
+        {"name":"Cookies & Cream Tub","price":"MRP"},
+        {"name":"Raj Bhog Premium Tub","price":"MRP"},
+        {"name":"Tutti Fruiti Premium Tub","price":"MRP"},
+        {"name":"Rajwadi Kulfi Tub","price":"MRP"},
+        {"name":"Kashmiri Gulkand Tub","price":"MRP"},
+        {"name":"Malai Kulfi Tub","price":"MRP"},
+        {"name":"Real Chocolate Tub","price":"MRP"}
       ]
     },
     {
